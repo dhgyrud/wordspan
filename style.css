@@ -53,3 +53,12 @@ aside section{left:0}
 aside h2{text-align:left}
 aside section::after{left:0}
 #initials,#eras,#categories{left:0}
+
+/* 2026-11-23: two- to four-line contextual notes directly under EACH historic photograph.
+   Retains the original four-column grid, image sizes, status markers and footnote captions. */
+.inline-detail:has(.photo-description){grid-template-rows:auto;row-gap:6px;}
+.inline-photo:has(.photo-description){height:auto;min-height:219px;display:flex;flex-direction:column;align-items:flex-start;}
+.inline-photo:has(.photo-description) img{width:344px;height:219px;flex:none;}
+.inline-photo .photo-description{width:344px;margin:7px 0 0;font-family:SM3KGothic,sans-serif;font-size:13.5px;line-height:19px;font-weight:400;word-break:keep-all;overflow-wrap:anywhere;white-space:normal;}
+.inline-detail:has(.photo-description) .inline-captions{grid-row:1;align-self:end;}
+.inline-detail:has(.photo-description) .inline-meaning{grid-row:1;}
