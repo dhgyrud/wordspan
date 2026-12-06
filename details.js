@@ -28,7 +28,7 @@ window.DETAILS={
   },
   "거리두기": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/8/8a/Abstandshinweis_gegen_COVID-19_Hof_20201105DSC5569.jpg"
+      "history/photo-001.webp"
     ],
     "captions": [
       "코로나19 유행기, 독일 호프에 설치된 거리두기 안내 표시."
@@ -46,7 +46,7 @@ window.DETAILS={
   },
   "건국": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/3/30/1948_downtown_Seoul,_Republic_of_Korea_(now_Sejong-daero)_on_15_August_with_crowds_celebrating_inauguration_of_new_Korean_government.jpg"
+      "history/photo-002.webp"
     ],
     "captions": [
       "1948년 8월 15일, 정부 수립을 기념해 서울 도심에 모인 사람들."
@@ -64,7 +64,7 @@ window.DETAILS={
   },
   "결전": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/4/42/Shokaku_Pearl_Harbor_1st_Wave.jpg"
+      "history/photo-003.webp"
     ],
     "captions": [
       "태평양전쟁 당시 일본 항공모함 쇼카쿠에서 발진하는 공격대."
@@ -82,7 +82,7 @@ window.DETAILS={
   },
   "고교평준화": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/d/d0/KSStudyRoomend.jpg"
+      "history/photo-004.webp"
     ],
     "captions": [
       "칸막이 열람석을 갖춘 대학 도서관. 입시·교육 항목의 참고 사진."
@@ -100,8 +100,8 @@ window.DETAILS={
   },
   "공출": {
     "images": [
-      "https://devin.aks.ac.kr/image/ecbc6c88-a899-4796-8124-a4aec1ecd159?preset=orig",
-      "https://upload.wikimedia.org/wikipedia/commons/d/dc/Approval_of_National_Mobilization_Law.jpg"
+      "history/photo-005.webp",
+      "history/photo-006.webp"
     ],
     "captions": [
       "일제강점기 곡물 공출을 알린 공출 고지서.",
@@ -123,8 +123,8 @@ window.DETAILS={
   },
   "공출제": {
     "images": [
-      "https://devin.aks.ac.kr/image/ecbc6c88-a899-4796-8124-a4aec1ecd159?preset=orig",
-      "https://devin.aks.ac.kr/image/beb67cd2-6a0b-4b71-8e36-3e74edb229af?preset=orig"
+      "history/photo-005.webp",
+      "history/photo-007.webp"
     ],
     "captions": [
       "일제강점기 곡물 공출을 알린 공출 고지서.",
@@ -146,7 +146,7 @@ window.DETAILS={
   },
   "과외금지": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/d/d0/KSStudyRoomend.jpg"
+      "history/photo-004.webp"
     ],
     "captions": [
       "칸막이 열람석을 갖춘 대학 도서관. 입시·교육 항목의 참고 사진."
@@ -164,7 +164,7 @@ window.DETAILS={
   },
   "광복": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/0/04/Seoul_Station_in_1945.8.15.jpg"
+      "history/photo-008.webp"
     ],
     "captions": [
       "광복을 맞은 1945년 8월 15일의 서울역."
@@ -182,8 +182,8 @@ window.DETAILS={
   },
   "광복군": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/2/27/Korea_Independence_Army.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/4/48/Korean_Liberation_Army_physical_training.png"
+      "history/photo-009.webp",
+      "history/photo-010.webp"
     ],
     "captions": [
       "중국 충칭에 집결한 한국광복군.",
@@ -205,7 +205,7 @@ window.DETAILS={
   },
   "광주민주화운동": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/9/9a/Korea-Gwangju-The_former_South_Jeolla_provincial_office_building-01A.jpg"
+      "history/photo-011.webp"
     ],
     "captions": [
       "5·18민주화운동의 현장인 광주 옛 전남도청 일대."
@@ -223,8 +223,8 @@ window.DETAILS={
   },
   "교복자율화": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/7/72/Front_of_Kyunggi_High_School.jpeg",
-      "https://upload.wikimedia.org/wikipedia/commons/4/46/Korean_school_uniform.jpg"
+      "history/photo-012.webp",
+      "history/photo-013.webp"
     ],
     "captions": [
       "서울 경기고등학교 정문. 중등교육 현장의 참고 사진.",
@@ -246,7 +246,7 @@ window.DETAILS={
   },
   "국가총동원": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/d/dc/Approval_of_National_Mobilization_Law.jpg"
+      "history/photo-006.webp"
     ],
     "captions": [
       "전시 인력과 물자 동원의 법적 배경이 된 국가총동원법 문서."
@@ -264,7 +264,7 @@ window.DETAILS={
   },
   "국민교육헌장": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/4/4e/%EA%B5%AD%EB%AF%BC%EA%B5%90%EC%9C%A1%ED%97%8C%EC%9E%A5_%EC%84%A0%ED%8F%AC%EC%8B%9D.jpg"
+      "history/photo-014.webp"
     ],
     "captions": [
       "1968년 12월 5일 국민교육헌장 선포식."
@@ -282,7 +282,7 @@ window.DETAILS={
   },
   "국민의례": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/9/94/%ED%95%9C%EA%B5%AD%EA%B4%91%EB%B3%B5%EA%B5%B0_%EC%84%9C%EB%AA%85%EB%AC%B8_%ED%83%9C%EA%B7%B9%EA%B8%B0.jpg"
+      "history/photo-015.webp"
     ],
     "captions": [
       "한국광복군 대원들의 서명이 남아 있는 태극기."
@@ -300,7 +300,7 @@ window.DETAILS={
   },
   "국민정신총동원": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/b/ba/Chosen-Jingu-front-view.jpg"
+      "history/photo-016.webp"
     ],
     "captions": [
       "황민화 정책과 신사 참배의 거점이었던 서울 남산 조선신궁."
@@ -318,7 +318,7 @@ window.DETAILS={
   },
   "국민총력": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/b/ba/Chosen-Jingu-front-view.jpg"
+      "history/photo-016.webp"
     ],
     "captions": [
       "황민화 정책과 신사 참배의 거점이었던 서울 남산 조선신궁."
@@ -336,7 +336,7 @@ window.DETAILS={
   },
   "국민학교": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/d/d2/%EA%B2%BD%EB%B3%B5%EC%B4%88%EB%93%B1%ED%95%99%EA%B5%90_%EA%B5%90%EC%8B%A4%EC%9D%98_%EC%88%98%EC%97%85_%EA%B4%91%EA%B2%BD.jpg"
+      "history/photo-017.webp"
     ],
     "captions": [
       "1976년 서울 경복국민학교 교실의 수업 모습."
@@ -354,7 +354,7 @@ window.DETAILS={
   },
   "국방헌금": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/4/4a/Imperial_Army_Special_volunteer_2.jpg"
+      "history/photo-018.webp"
     ],
     "captions": [
       "일제의 육군특별지원병 제도 관련 기록사진."
@@ -372,7 +372,7 @@ window.DETAILS={
   },
   "국회의원": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/0/0e/Republic_of_Korea_capitol.jpg"
+      "history/photo-019.webp"
     ],
     "captions": [
       "서울 여의도에 자리한 대한민국 국회의사당."
@@ -390,7 +390,7 @@ window.DETAILS={
   },
   "군사정변": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/2/20/5.16_Coup_Park_Chung-hee.jpg"
+      "history/photo-020.webp"
     ],
     "captions": [
       "5·16 군사정변 당시의 박정희."
@@ -408,7 +408,7 @@ window.DETAILS={
   },
   "귀순": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/6/61/Imjin_River_from_Imjingak.jpg"
+      "history/photo-021.webp"
     ],
     "captions": [
       "분단 접경 지역인 임진각에서 바라본 임진강."
@@ -426,7 +426,7 @@ window.DETAILS={
   },
   "근로보국": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/d/dc/Approval_of_National_Mobilization_Law.jpg"
+      "history/photo-006.webp"
     ],
     "captions": [
       "전시 인력과 물자 동원의 법적 배경이 된 국가총동원법 문서."
@@ -444,7 +444,7 @@ window.DETAILS={
   },
   "근로정신대": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/c/c5/Women_volunteer_corps2.JPG"
+      "history/photo-022.webp"
     ],
     "captions": [
       "1944년 전시 노동에 동원된 여자근로정신대 관련 기록사진."
@@ -462,7 +462,7 @@ window.DETAILS={
   },
   "근우회": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/9/94/%EB%82%98%ED%98%9C%EC%84%9D-Na_Hye-seok.jpg"
+      "history/photo-023.webp"
     ],
     "captions": [
       "일제강점기 여성의 삶과 권리를 글과 그림으로 다룬 나혜석."
@@ -480,8 +480,8 @@ window.DETAILS={
   },
   "금모으기": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/5/5e/International_Monetary_Fund_(IMF)_(53844898894).jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/f/fc/%EA%B8%88_%EB%AA%A8%EC%9C%BC%EA%B8%B0_%EC%9A%B4%EB%8F%99.jpg"
+      "history/photo-024.webp",
+      "history/photo-025.webp"
     ],
     "captions": [
       "한국의 1997년 외환위기와 관련된 국제통화기금의 워싱턴 본부.",
@@ -503,7 +503,7 @@ window.DETAILS={
   },
   "긴급조치": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/b/b1/Park_Chung_Hee_(%EB%B0%95%EC%A0%95%ED%9D%AC)_Presidential_Portrait.jpg"
+      "history/photo-026.webp"
     ],
     "captions": [
       "3선 개헌과 유신체제 시기 대통령 박정희."
@@ -521,7 +521,7 @@ window.DETAILS={
   },
   "남북협상": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/c/c8/%EB%82%A8%EB%B6%81%EC%97%B0%EC%84%9D%ED%9A%8C%EC%9D%98_%EC%A3%BC%EC%84%9D%EB%8B%A8.jpg"
+      "history/photo-027.webp"
     ],
     "captions": [
       "1948년 남북연석회의 주석단."
@@ -539,7 +539,7 @@ window.DETAILS={
   },
   "내선일체": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/e/e9/Naisen_ittai_postcard.jpg"
+      "history/photo-028.webp"
     ],
     "captions": [
       "‘내선일체’를 내세운 일제의 선전 엽서."
@@ -557,7 +557,7 @@ window.DETAILS={
   },
   "노동자대투쟁": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/b/b8/%EC%A0%84%ED%83%9C%EC%9D%BC_%ED%9D%89%EC%83%81.jpg"
+      "history/photo-029.webp"
     ],
     "captions": [
       "청계천 봉제 노동자 전태일의 흉상."
@@ -575,8 +575,8 @@ window.DETAILS={
   },
   "농촌계몽": {
     "images": [
-      "https://devin.aks.ac.kr/image/4ee2075a-6af6-4c28-aab8-f6a5c350fca2?preset=orig",
-      "https://upload.wikimedia.org/wikipedia/commons/6/67/20230819_%EC%B5%9C%EC%9A%A9%EC%8B%A0%EA%B8%B0%EB%85%90%EA%B4%80001.jpg"
+      "history/photo-030.webp",
+      "history/photo-031.webp"
     ],
     "captions": [
       "농촌에서 교육과 계몽 활동을 펼친 브나로드운동의 기록.",
@@ -598,7 +598,7 @@ window.DETAILS={
   },
   "농촌진흥운동": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/6/67/20230819_%EC%B5%9C%EC%9A%A9%EC%8B%A0%EA%B8%B0%EB%85%90%EA%B4%80001.jpg"
+      "history/photo-031.webp"
     ],
     "captions": [
       "농촌에서 한글 교육과 계몽운동을 펼친 최용신의 기념관."
@@ -616,8 +616,8 @@ window.DETAILS={
   },
   "단독정부": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/3/30/1948_downtown_Seoul,_Republic_of_Korea_(now_Sejong-daero)_on_15_August_with_crowds_celebrating_inauguration_of_new_Korean_government.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/a/a6/Ceremony_inaugurating_the_government_of_the_Republic_of_Korea.JPG"
+      "history/photo-002.webp",
+      "history/photo-032.webp"
     ],
     "captions": [
       "1948년 8월 15일, 정부 수립을 기념해 서울 도심에 모인 사람들.",
@@ -639,7 +639,7 @@ window.DETAILS={
   },
   "대공황": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/6/6c/Unemployed_men_queued_outside_a_depression_soup_kitchen_opened_in_Chicago_by_Al_Capone,_02-1931_-_NARA_-_541927.jpg"
+      "history/photo-033.webp"
     ],
     "captions": [
       "1931년 미국 시카고 무료급식소 앞에 줄을 선 실업자들."
@@ -657,7 +657,7 @@ window.DETAILS={
   },
   "대마초파동": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/4/48/Marijuana.jpg"
+      "history/photo-034.webp"
     ],
     "captions": [
       "1970년대 대마초 파동에서 단속 대상이 된 대마의 잎."
@@ -675,7 +675,7 @@ window.DETAILS={
   },
   "대한민국": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/3/30/1948_downtown_Seoul,_Republic_of_Korea_(now_Sejong-daero)_on_15_August_with_crowds_celebrating_inauguration_of_new_Korean_government.jpg"
+      "history/photo-002.webp"
     ],
     "captions": [
       "1948년 8월 15일, 정부 수립을 기념해 서울 도심에 모인 사람들."
@@ -693,8 +693,8 @@ window.DETAILS={
   },
   "독립": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/0/04/Seoul_Station_in_1945.8.15.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/b/b1/Seoul_on_Independence_Day_in_1945.jpg"
+      "history/photo-008.webp",
+      "history/photo-035.webp"
     ],
     "captions": [
       "광복을 맞은 1945년 8월 15일의 서울역.",
@@ -716,7 +716,7 @@ window.DETAILS={
   },
   "두발자율화": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/7/72/Front_of_Kyunggi_High_School.jpeg"
+      "history/photo-012.webp"
     ],
     "captions": [
       "서울 경기고등학교 정문. 중등교육 현장의 참고 사진."
@@ -734,8 +734,8 @@ window.DETAILS={
   },
   "등화관제": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/d/d8/Belsize_Park_deep_level_shelter_1.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/8/86/WPA_Blackout_poster.jpg"
+      "history/photo-036.webp",
+      "history/photo-037.webp"
     ],
     "captions": [
       "영국 런던 벨사이즈파크의 지하 방공호. 공습 대비 시설의 사례.",
@@ -757,7 +757,7 @@ window.DETAILS={
   },
   "만주": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/1/18/Manchukuo_Hsinking_station.jpg"
+      "history/photo-038.webp"
     ],
     "captions": [
       "만주국 수도 신징(현 창춘)의 철도역."
@@ -775,7 +775,7 @@ window.DETAILS={
   },
   "만주국": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/1/18/Manchukuo_Hsinking_station.jpg"
+      "history/photo-038.webp"
     ],
     "captions": [
       "만주국 수도 신징(현 창춘)의 철도역."
@@ -793,7 +793,7 @@ window.DETAILS={
   },
   "멸공": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/e/e6/Demoralization_Leaflet_7230_Korean_War.jpeg"
+      "history/photo-039.webp"
     ],
     "captions": [
       "한국전쟁 당시 심리전에 쓰인 전단 7230호."
@@ -811,8 +811,8 @@ window.DETAILS={
   },
   "문맹퇴치": {
     "images": [
-      "https://devin.aks.ac.kr/image/4ee2075a-6af6-4c28-aab8-f6a5c350fca2?preset=orig",
-      "https://upload.wikimedia.org/wikipedia/commons/6/67/20230819_%EC%B5%9C%EC%9A%A9%EC%8B%A0%EA%B8%B0%EB%85%90%EA%B4%80001.jpg"
+      "history/photo-030.webp",
+      "history/photo-031.webp"
     ],
     "captions": [
       "농촌에서 교육과 계몽 활동을 펼친 브나로드운동의 기록.",
@@ -834,7 +834,7 @@ window.DETAILS={
   },
   "물산장려": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/9/9d/Cho_Man-sik_02.jpg"
+      "history/photo-040.webp"
     ],
     "captions": [
       "조선물산장려운동을 이끈 조만식."
@@ -852,7 +852,7 @@ window.DETAILS={
   },
   "미군부대": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/2/2b/Hodge_Surrender_Japanese_Forces.jpg"
+      "history/photo-041.webp"
     ],
     "captions": [
       "미군의 일본군 항복 접수 현장과 존 하지 중장."
@@ -870,7 +870,7 @@ window.DETAILS={
   },
   "미군정": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/2/2b/Hodge_Surrender_Japanese_Forces.jpg"
+      "history/photo-041.webp"
     ],
     "captions": [
       "미군의 일본군 항복 접수 현장과 존 하지 중장."
@@ -888,7 +888,7 @@ window.DETAILS={
   },
   "미니스커트단속": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/d/da/1971%EB%85%84_%EA%B4%91%ED%99%94%EB%AC%B8_%EC%A2%85%ED%95%A9%EC%B2%AD%EC%82%AC.jpg"
+      "history/photo-042.webp"
     ],
     "captions": [
       "통행과 복장 단속이 이뤄지던 시대의 서울 광화문 일대, 1971년."
@@ -906,7 +906,7 @@ window.DETAILS={
   },
   "미소공동위원회": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/2/24/1946-03-20_the_1st_Joint_US-Soviet_Commission_meetings_in_Seoul.jpg"
+      "history/photo-043.webp"
     ],
     "captions": [
       "1946년 3월 20일 서울에서 열린 제1차 미소공동위원회."
@@ -924,7 +924,7 @@ window.DETAILS={
   },
   "민립대학": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/4/47/Keijo_Imperial_University.JPG"
+      "history/photo-044.webp"
     ],
     "captions": [
       "일제강점기 경성제국대학. 민립대학 설립운동과 대비되는 관립 교육기관."
@@ -942,7 +942,7 @@ window.DETAILS={
   },
   "민방위": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/2/27/Korea_Civil_Defense_Exercise_05_(13142415165).jpg"
+      "history/photo-045.webp"
     ],
     "captions": [
       "2014년 3월 서울에서 실시된 제393차 민방위 훈련."
@@ -960,7 +960,7 @@ window.DETAILS={
   },
   "민족반역자": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/7/76/%EB%B0%98%EB%AF%BC%ED%8A%B9%EC%9C%84_%ED%88%AC%EC%84%9C%ED%95%A8.jpg"
+      "history/photo-046.webp"
     ],
     "captions": [
       "반민족행위특별조사위원회에서 사용한 투서함."
@@ -978,7 +978,7 @@ window.DETAILS={
   },
   "민족운동": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/2/27/Korea_Independence_Army.jpg"
+      "history/photo-009.webp"
     ],
     "captions": [
       "민족 독립운동의 한 갈래였던 무장투쟁 조직 한국광복군."
@@ -996,7 +996,7 @@ window.DETAILS={
   },
   "민주화": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/4/4d/%EA%B3%A0_%EC%9D%B4%ED%95%9C%EC%97%B4_%EC%B6%94%EB%AA%A8_%EA%B5%B0%EC%A4%91.jpg"
+      "history/photo-047.webp"
     ],
     "captions": [
       "1987년 6월항쟁 뒤 이한열을 추모하기 위해 모인 시민들."
@@ -1014,7 +1014,7 @@ window.DETAILS={
   },
   "반공": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/e/e6/Demoralization_Leaflet_7230_Korean_War.jpeg"
+      "history/photo-039.webp"
     ],
     "captions": [
       "한국전쟁 당시 심리전에 쓰인 전단 7230호."
@@ -1032,7 +1032,7 @@ window.DETAILS={
   },
   "반탁": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/f/fe/Anti-Trusteeship_Campaign.jpg"
+      "history/photo-048.webp"
     ],
     "captions": [
       "해방 뒤 신탁통치를 둘러싼 대립. 사진은 반탁 집회."
@@ -1050,7 +1050,7 @@ window.DETAILS={
   },
   "발췌개헌": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/3/38/Syngman_Rhee_presidential_portrait.jpg"
+      "history/photo-049.webp"
     ],
     "captions": [
       "발췌개헌과 사사오입 개헌 당시 대통령이었던 이승만."
@@ -1068,7 +1068,7 @@ window.DETAILS={
   },
   "방공": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/2/27/Korea_Civil_Defense_Exercise_05_(13142415165).jpg"
+      "history/photo-045.webp"
     ],
     "captions": [
       "2014년 3월 서울에서 실시된 제393차 민방위 훈련."
@@ -1086,7 +1086,7 @@ window.DETAILS={
   },
   "방공호": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/d/d8/Belsize_Park_deep_level_shelter_1.jpg"
+      "history/photo-036.webp"
     ],
     "captions": [
       "영국 런던 벨사이즈파크의 지하 방공호. 공습 대비 시설의 사례."
@@ -1104,7 +1104,7 @@ window.DETAILS={
   },
   "방위성금": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/5/53/Armed_Forces_Day_of_South_Korea_(1973)_1.jpg"
+      "history/photo-050.webp"
     ],
     "captions": [
       "1973년 대한민국 국군의 날 행사."
@@ -1122,7 +1122,7 @@ window.DETAILS={
   },
   "배급": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/0/06/Romanian_ration-card_for_bread,_1989.jpg"
+      "history/photo-051.webp"
     ],
     "captions": [
       "1989년 루마니아에서 발행한 빵 배급표. 배급제 자료의 한 예."
@@ -1140,7 +1140,7 @@ window.DETAILS={
   },
   "배급제": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/0/06/Romanian_ration-card_for_bread,_1989.jpg"
+      "history/photo-051.webp"
     ],
     "captions": [
       "1989년 루마니아에서 발행한 빵 배급표. 배급제 자료의 한 예."
@@ -1158,7 +1158,7 @@ window.DETAILS={
   },
   "백골단": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/4/4d/%EA%B3%A0_%EC%9D%B4%ED%95%9C%EC%97%B4_%EC%B6%94%EB%AA%A8_%EA%B5%B0%EC%A4%91.jpg"
+      "history/photo-047.webp"
     ],
     "captions": [
       "1987년 6월항쟁 뒤 이한열을 추모하기 위해 모인 시민들."
@@ -1176,7 +1176,7 @@ window.DETAILS={
   },
   "백신패스": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/3/3f/Coronavirus_Check_by_Drive-Through.jpg"
+      "history/photo-052.webp"
     ],
     "captions": [
       "국내 코로나19 대응 현장의 드라이브스루 검사."
@@ -1194,7 +1194,7 @@ window.DETAILS={
   },
   "베트남전쟁": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/9/9c/%EC%9B%94%EB%82%A8%EC%B0%B8%EC%A0%84%EA%B8%B0%EB%85%90%ED%83%91_1.jpg"
+      "history/photo-053.webp"
     ],
     "captions": [
       "베트남전쟁 파병을 기념하는 월남참전기념탑."
@@ -1212,7 +1212,7 @@ window.DETAILS={
   },
   "부산정치파동": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/3/38/Syngman_Rhee_presidential_portrait.jpg"
+      "history/photo-049.webp"
     ],
     "captions": [
       "발췌개헌과 사사오입 개헌 당시 대통령이었던 이승만."
@@ -1230,8 +1230,8 @@ window.DETAILS={
   },
   "브나로드": {
     "images": [
-      "https://devin.aks.ac.kr/image/4ee2075a-6af6-4c28-aab8-f6a5c350fca2?preset=orig",
-      "https://devin.aks.ac.kr/image/2f489c5e-4162-47e9-867c-618e63a9f107?preset=orig"
+      "history/photo-030.webp",
+      "history/photo-054.webp"
     ],
     "captions": [
       "농촌에서 교육과 계몽 활동을 펼친 브나로드운동의 기록.",
@@ -1253,8 +1253,8 @@ window.DETAILS={
   },
   "비무장지대": {
     "images": [
-      "https://devin.aks.ac.kr/image/b58c6ab4-054f-473a-854c-e079111022c7?preset=orig",
-      "https://upload.wikimedia.org/wikipedia/commons/e/ea/070401_Panmunjeom3.jpg"
+      "history/photo-055.webp",
+      "history/photo-056.webp"
     ],
     "captions": [
       "휴전선 남쪽 비무장지대의 경계를 지키는 국군.",
@@ -1276,7 +1276,7 @@ window.DETAILS={
   },
   "사사오입": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/3/38/Syngman_Rhee_presidential_portrait.jpg"
+      "history/photo-049.webp"
     ],
     "captions": [
       "발췌개헌과 사사오입 개헌 당시 대통령이었던 이승만."
@@ -1294,7 +1294,7 @@ window.DETAILS={
   },
   "사회적거리두기": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/8/8a/Abstandshinweis_gegen_COVID-19_Hof_20201105DSC5569.jpg"
+      "history/photo-001.webp"
     ],
     "captions": [
       "코로나19 유행기, 독일 호프에 설치된 거리두기 안내 표시."
@@ -1312,7 +1312,7 @@ window.DETAILS={
   },
   "삼청교육대": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/0/03/Chun_Doo-hwan_1983_(cropped).JPEG"
+      "history/photo-057.webp"
     ],
     "captions": [
       "신군부의 중심 인물이었던 전두환, 1983년."
@@ -1330,7 +1330,7 @@ window.DETAILS={
   },
   "새마을운동": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/e/e1/%EA%B5%90%EC%9C%A1_%EC%82%AC%EC%A7%84.jpg"
+      "history/photo-058.webp"
     ],
     "captions": [
       "새마을 지도자들이 교육을 받는 모습."
@@ -1348,7 +1348,7 @@ window.DETAILS={
   },
   "서울의 봄": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/0/03/Chun_Doo-hwan_1983_(cropped).JPEG"
+      "history/photo-057.webp"
     ],
     "captions": [
       "신군부의 중심 인물이었던 전두환, 1983년."
@@ -1366,7 +1366,7 @@ window.DETAILS={
   },
   "선거": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/0/0e/Republic_of_Korea_capitol.jpg"
+      "history/photo-019.webp"
     ],
     "captions": [
       "서울 여의도에 자리한 대한민국 국회의사당."
@@ -1384,7 +1384,7 @@ window.DETAILS={
   },
   "소군정": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/f/fc/Shtykov_and_Lebedev_in_1940%27s.jpg"
+      "history/photo-059.webp"
     ],
     "captions": [
       "해방 직후 북한 지역 소련군정의 슈티코프와 레베데프."
@@ -1402,7 +1402,7 @@ window.DETAILS={
   },
   "소년운동": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/8/83/%EB%B0%A9%EC%A0%95%ED%99%98.JPG"
+      "history/photo-060.webp"
     ],
     "captions": [
       "어린이날 제정과 소년운동에 참여한 방정환."
@@ -1420,7 +1420,7 @@ window.DETAILS={
   },
   "신간회": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/4/4a/%EC%8B%A0%EA%B0%84%ED%9A%8C_%ED%95%B4%EC%86%8C.jpg"
+      "history/photo-061.webp"
     ],
     "captions": [
       "1931년 신간회 해소를 주장한 책의 표지."
@@ -1438,7 +1438,7 @@ window.DETAILS={
   },
   "신군부": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/0/03/Chun_Doo-hwan_1983_(cropped).JPEG"
+      "history/photo-057.webp"
     ],
     "captions": [
       "신군부의 중심 인물이었던 전두환, 1983년."
@@ -1456,7 +1456,7 @@ window.DETAILS={
   },
   "신탁통치": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/f/fe/Anti-Trusteeship_Campaign.jpg"
+      "history/photo-048.webp"
     ],
     "captions": [
       "해방 뒤 신탁통치를 둘러싼 대립. 사진은 반탁 집회."
@@ -1474,7 +1474,7 @@ window.DETAILS={
   },
   "애국반": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/e/e9/Naisen_ittai_postcard.jpg"
+      "history/photo-028.webp"
     ],
     "captions": [
       "애국반이 조직되던 일제 말기의 ‘내선일체’ 선전 엽서."
@@ -1492,7 +1492,7 @@ window.DETAILS={
   },
   "야간통행금지 해제": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/d/da/1971%EB%85%84_%EA%B4%91%ED%99%94%EB%AC%B8_%EC%A2%85%ED%95%A9%EC%B2%AD%EC%82%AC.jpg"
+      "history/photo-042.webp"
     ],
     "captions": [
       "통행과 복장 단속이 이뤄지던 시대의 서울 광화문 일대, 1971년."
@@ -1510,7 +1510,7 @@ window.DETAILS={
   },
   "언론통폐합": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/0/03/Chun_Doo-hwan_1983_(cropped).JPEG"
+      "history/photo-057.webp"
     ],
     "captions": [
       "신군부의 중심 인물이었던 전두환, 1983년."
@@ -1528,7 +1528,7 @@ window.DETAILS={
   },
   "여성운동": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/9/94/%EB%82%98%ED%98%9C%EC%84%9D-Na_Hye-seok.jpg"
+      "history/photo-023.webp"
     ],
     "captions": [
       "일제강점기 여성의 삶과 권리를 글과 그림으로 다룬 나혜석."
@@ -1546,8 +1546,8 @@ window.DETAILS={
   },
   "여순사건": {
     "images": [
-      "https://devin.aks.ac.kr/image/8ee61176-41f9-4091-b046-a849ccbc2d07?preset=orig",
-      "https://upload.wikimedia.org/wikipedia/commons/2/23/Korail_Jeolla_Gyeongjeon_Line_Suncheon_Station.jpg"
+      "history/photo-062.webp",
+      "history/photo-063.webp"
     ],
     "captions": [
       "1948년 여수·순천 10·19사건 당시 검거된 사람들.",
@@ -1569,7 +1569,7 @@ window.DETAILS={
   },
   "오일쇼크": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/6/6d/No_gas_1974.jpg"
+      "history/photo-064.webp"
     ],
     "captions": [
       "1974년 미국, 휘발유 품절을 알리는 안내문."
@@ -1587,7 +1587,7 @@ window.DETAILS={
   },
   "옥음방송": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/f/f0/Gyokuon-ban.jpg"
+      "history/photo-065.webp"
     ],
     "captions": [
       "1945년 일본의 항복 방송을 위해 제작된 녹음반."
@@ -1605,7 +1605,7 @@ window.DETAILS={
   },
   "우익": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/a/aa/Kim_Kyu-sik.JPG"
+      "history/photo-066.webp"
     ],
     "captions": [
       "해방 이후 좌우합작운동을 이끈 김규식."
@@ -1623,7 +1623,7 @@ window.DETAILS={
   },
   "월남": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/d/d1/Korean_refugees_aboard_SS_Meredith_Victory_in_December_1950_(NH_95597).jpg"
+      "history/photo-067.webp"
     ],
     "captions": [
       "북한 흥남에서 남쪽으로 피란한 사람들, 1950년 12월."
@@ -1641,7 +1641,7 @@ window.DETAILS={
   },
   "월남전": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/9/9c/%EC%9B%94%EB%82%A8%EC%B0%B8%EC%A0%84%EA%B8%B0%EB%85%90%ED%83%91_1.jpg"
+      "history/photo-053.webp"
     ],
     "captions": [
       "베트남전쟁 파병을 기념하는 월남참전기념탑."
@@ -1659,7 +1659,7 @@ window.DETAILS={
   },
   "월남파병": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/9/9c/%EC%9B%94%EB%82%A8%EC%B0%B8%EC%A0%84%EA%B8%B0%EB%85%90%ED%83%91_1.jpg"
+      "history/photo-053.webp"
     ],
     "captions": [
       "베트남전쟁 파병을 기념하는 월남참전기념탑."
@@ -1677,7 +1677,7 @@ window.DETAILS={
   },
   "월북": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/6/61/Imjin_River_from_Imjingak.jpg"
+      "history/photo-021.webp"
     ],
     "captions": [
       "분단 접경 지역인 임진각에서 바라본 임진강."
@@ -1695,7 +1695,7 @@ window.DETAILS={
   },
   "위드코로나": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/3/3f/Coronavirus_Check_by_Drive-Through.jpg"
+      "history/photo-052.webp"
     ],
     "captions": [
       "국내 코로나19 대응 현장의 드라이브스루 검사."
@@ -1713,7 +1713,7 @@ window.DETAILS={
   },
   "유신": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/b/b1/Park_Chung_Hee_(%EB%B0%95%EC%A0%95%ED%9D%AC)_Presidential_Portrait.jpg"
+      "history/photo-026.webp"
     ],
     "captions": [
       "3선 개헌과 유신체제 시기 대통령 박정희."
@@ -1731,7 +1731,7 @@ window.DETAILS={
   },
   "유신체제": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/b/b1/Park_Chung_Hee_(%EB%B0%95%EC%A0%95%ED%9D%AC)_Presidential_Portrait.jpg"
+      "history/photo-026.webp"
     ],
     "captions": [
       "3선 개헌과 유신체제 시기 대통령 박정희."
@@ -1749,7 +1749,7 @@ window.DETAILS={
   },
   "유신헌법": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/b/b1/Park_Chung_Hee_(%EB%B0%95%EC%A0%95%ED%9D%AC)_Presidential_Portrait.jpg"
+      "history/photo-026.webp"
     ],
     "captions": [
       "3선 개헌과 유신체제 시기 대통령 박정희."
@@ -1767,8 +1767,8 @@ window.DETAILS={
   },
   "이산가족찾기": {
     "images": [
-      "https://devin.aks.ac.kr/image/f311410c-7c52-4be3-a513-1aba1876945e?preset=orig",
-      "https://upload.wikimedia.org/wikipedia/commons/0/0b/Looking_for_families_separated_1983-07-10.png"
+      "history/photo-068.webp",
+      "history/photo-069.webp"
     ],
     "captions": [
       "이산가족을 찾는 벽보가 가득 붙은 서울 KBS 방송국.",
@@ -1790,7 +1790,7 @@ window.DETAILS={
   },
   "인민위원회": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/0/01/Yuh_Woon-Hyung.jpg"
+      "history/photo-070.webp"
     ],
     "captions": [
       "광복 직후 건국준비위원회와 조선인민공화국 수립에 참여한 여운형."
@@ -1808,8 +1808,8 @@ window.DETAILS={
   },
   "자가격리": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/3/3f/Coronavirus_Check_by_Drive-Through.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/c/cc/20200322_%EC%BD%94%EB%A1%9C%EB%82%9819_%ED%83%80%EC%8B%9C%EB%8F%84_%ED%99%95%EC%A7%84%EC%9E%90_%EC%9D%B4%EC%86%A1(%EB%B6%80%EC%82%B0%EC%9D%98%EB%A3%8C%EC%9B%90)_05.jpg"
+      "history/photo-052.webp",
+      "history/photo-071.webp"
     ],
     "captions": [
       "국내 코로나19 대응 현장의 드라이브스루 검사.",
@@ -1831,7 +1831,7 @@ window.DETAILS={
   },
   "자유당": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/3/38/Syngman_Rhee_presidential_portrait.jpg"
+      "history/photo-049.webp"
     ],
     "captions": [
       "발췌개헌과 사사오입 개헌 당시 대통령이었던 이승만."
@@ -1849,7 +1849,7 @@ window.DETAILS={
   },
   "장발단속": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/d/da/1971%EB%85%84_%EA%B4%91%ED%99%94%EB%AC%B8_%EC%A2%85%ED%95%A9%EC%B2%AD%EC%82%AC.jpg"
+      "history/photo-042.webp"
     ],
     "captions": [
       "통행과 복장 단속이 이뤄지던 시대의 서울 광화문 일대, 1971년."
@@ -1867,7 +1867,7 @@ window.DETAILS={
   },
   "전대협": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/4/4d/%EA%B3%A0_%EC%9D%B4%ED%95%9C%EC%97%B4_%EC%B6%94%EB%AA%A8_%EA%B5%B0%EC%A4%91.jpg"
+      "history/photo-047.webp"
     ],
     "captions": [
       "1987년 6월항쟁 뒤 이한열을 추모하기 위해 모인 시민들."
@@ -1885,7 +1885,7 @@ window.DETAILS={
   },
   "전태일": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/b/b8/%EC%A0%84%ED%83%9C%EC%9D%BC_%ED%9D%89%EC%83%81.jpg"
+      "history/photo-029.webp"
     ],
     "captions": [
       "청계천 봉제 노동자 전태일의 흉상."
@@ -1903,8 +1903,8 @@ window.DETAILS={
   },
   "정부수립": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/3/30/1948_downtown_Seoul,_Republic_of_Korea_(now_Sejong-daero)_on_15_August_with_crowds_celebrating_inauguration_of_new_Korean_government.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/a/a6/Ceremony_inaugurating_the_government_of_the_Republic_of_Korea.JPG"
+      "history/photo-002.webp",
+      "history/photo-032.webp"
     ],
     "captions": [
       "1948년 8월 15일, 정부 수립을 기념해 서울 도심에 모인 사람들.",
@@ -1926,7 +1926,7 @@ window.DETAILS={
   },
   "정신대": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/c/c5/Women_volunteer_corps2.JPG"
+      "history/photo-022.webp"
     ],
     "captions": [
       "1944년 전시 노동에 동원된 여자근로정신대 관련 기록사진."
@@ -1944,7 +1944,7 @@ window.DETAILS={
   },
   "제주4·3": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/8/8b/%EC%A0%9C%EC%A3%BC_4%C2%B73_%EC%82%AC%EA%B1%B4_%EC%A0%9C1%ED%9A%8C_%ED%95%A9%EB%8F%99%EC%9C%84%EB%A0%B9%EC%A0%9C.jpg"
+      "history/photo-072.webp"
     ],
     "captions": [
       "제주4·3사건 희생자들을 기리는 제1회 합동위령제."
@@ -1962,7 +1962,7 @@ window.DETAILS={
   },
   "제헌국회": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/9/9e/Declaration_of_Korean_Constitution.jpg"
+      "history/photo-073.webp"
     ],
     "captions": [
       "제헌 헌법에 서명하는 이승만 국회의장."
@@ -1980,7 +1980,7 @@ window.DETAILS={
   },
   "제헌절": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/9/9e/Declaration_of_Korean_Constitution.jpg"
+      "history/photo-073.webp"
     ],
     "captions": [
       "제헌 헌법에 서명하는 이승만 국회의장."
@@ -1998,7 +1998,7 @@ window.DETAILS={
   },
   "제헌헌법": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/9/9e/Declaration_of_Korean_Constitution.jpg"
+      "history/photo-073.webp"
     ],
     "captions": [
       "제헌 헌법에 서명하는 이승만 국회의장."
@@ -2016,7 +2016,7 @@ window.DETAILS={
   },
   "졸업정원제": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/d/d0/KSStudyRoomend.jpg"
+      "history/photo-004.webp"
     ],
     "captions": [
       "칸막이 열람석을 갖춘 대학 도서관. 입시·교육 항목의 참고 사진."
@@ -2034,7 +2034,7 @@ window.DETAILS={
   },
   "좌우합작": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/a/aa/Kim_Kyu-sik.JPG"
+      "history/photo-066.webp"
     ],
     "captions": [
       "해방 이후 좌우합작운동을 이끈 김규식."
@@ -2052,8 +2052,8 @@ window.DETAILS={
   },
   "지원병": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/4/4a/Imperial_Army_Special_volunteer_2.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/7/74/Imperial_Army_Special_volunteer_1.jpg"
+      "history/photo-018.webp",
+      "history/photo-074.webp"
     ],
     "captions": [
       "일제의 육군특별지원병 제도 관련 기록사진.",
@@ -2075,8 +2075,8 @@ window.DETAILS={
   },
   "직선제": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/4/4d/%EA%B3%A0_%EC%9D%B4%ED%95%9C%EC%97%B4_%EC%B6%94%EB%AA%A8_%EA%B5%B0%EC%A4%91.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/2/20/%EB%8C%80%ED%86%B5%EB%A0%B9%EC%A7%81%EC%84%A0%EC%A0%9C_%EA%B0%9C%ED%97%8C_%EC%B0%AC%EB%B0%98_%EA%B5%AD%EB%AF%BC%ED%88%AC%ED%91%9C.jpg"
+      "history/photo-047.webp",
+      "history/photo-075.webp"
     ],
     "captions": [
       "1987년 6월항쟁 뒤 이한열을 추모하기 위해 모인 시민들.",
@@ -2098,7 +2098,7 @@ window.DETAILS={
   },
   "징병제": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/e/e0/First_conscription_examination_conducted_on_16_December_1949.jpg"
+      "history/photo-076.webp"
     ],
     "captions": [
       "1949년 12월 16일 실시된 대한민국 최초의 징병검사."
@@ -2116,7 +2116,7 @@ window.DETAILS={
   },
   "징용": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/6/6b/Battle-Ship_Island_Nagasaki_Japan.jpg"
+      "history/photo-077.webp"
     ],
     "captions": [
       "일제강점기 조선인 노동자가 동원된 일본 나가사키 하시마섬."
@@ -2134,7 +2134,7 @@ window.DETAILS={
   },
   "찬탁": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/f/fe/Anti-Trusteeship_Campaign.jpg"
+      "history/photo-048.webp"
     ],
     "captions": [
       "해방 뒤 신탁통치를 둘러싼 대립. 사진은 반탁 집회."
@@ -2152,7 +2152,7 @@ window.DETAILS={
   },
   "창씨개명": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/e/e9/Naisen_ittai_postcard.jpg"
+      "history/photo-028.webp"
     ],
     "captions": [
       "‘내선일체’를 내세운 일제의 선전 엽서."
@@ -2170,7 +2170,7 @@ window.DETAILS={
   },
   "청계천피복노조": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/b/b8/%EC%A0%84%ED%83%9C%EC%9D%BC_%ED%9D%89%EC%83%81.jpg"
+      "history/photo-029.webp"
     ],
     "captions": [
       "청계천 봉제 노동자 전태일의 흉상."
@@ -2188,8 +2188,8 @@ window.DETAILS={
   },
   "카프": {
     "images": [
-      "https://devin.aks.ac.kr/image/c117f71f-2abc-468b-b3b8-73abde30b27d?preset=orig",
-      "https://upload.wikimedia.org/wikipedia/commons/5/58/1952-10_1952%E5%B9%B410%E6%9C%882%E6%97%A5%E4%BA%9A%E6%B4%B2%E5%A4%AA%E5%B9%B3%E6%B4%8B%E5%8C%BA%E5%9F%9F%E5%92%8C%E5%B9%B3%E4%BC%9A%E8%AE%AE%E7%BE%8E%E5%9B%BD%E4%BB%A3%E8%A1%A8%E5%9B%A2%E9%95%BF%E4%B8%8E%E6%9C%9D%E9%B2%9C%E4%BB%A3%E8%A1%A8%E9%9F%A9%E9%9B%AA%E9%87%8E.png"
+      "history/photo-078.webp",
+      "history/photo-079.webp"
     ],
     "captions": [
       "카프에서 활동한 임화가 이재욱과 함께 펴낸 『조선민요선』(1939).",
@@ -2211,8 +2211,8 @@ window.DETAILS={
   },
   "코로나19": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/3/3f/Coronavirus_Check_by_Drive-Through.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/c/cc/20200322_%EC%BD%94%EB%A1%9C%EB%82%9819_%ED%83%80%EC%8B%9C%EB%8F%84_%ED%99%95%EC%A7%84%EC%9E%90_%EC%9D%B4%EC%86%A1(%EB%B6%80%EC%82%B0%EC%9D%98%EB%A3%8C%EC%9B%90)_05.jpg"
+      "history/photo-052.webp",
+      "history/photo-071.webp"
     ],
     "captions": [
       "국내 코로나19 대응 현장의 드라이브스루 검사.",
@@ -2234,7 +2234,7 @@ window.DETAILS={
   },
   "토월회": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/f/f5/Chosen_Theatre_Open_6NOV1922.jpg"
+      "history/photo-080.webp"
     ],
     "captions": [
       "1923년 토월회 창립공연이 열린 조선극장의 개관 당시 자료."
@@ -2252,7 +2252,7 @@ window.DETAILS={
   },
   "통일주체국민회의": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/b/b1/Park_Chung_Hee_(%EB%B0%95%EC%A0%95%ED%9D%AC)_Presidential_Portrait.jpg"
+      "history/photo-026.webp"
     ],
     "captions": [
       "3선 개헌과 유신체제 시기 대통령 박정희."
@@ -2270,7 +2270,7 @@ window.DETAILS={
   },
   "통행금지": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/d/da/1971%EB%85%84_%EA%B4%91%ED%99%94%EB%AC%B8_%EC%A2%85%ED%95%A9%EC%B2%AD%EC%82%AC.jpg"
+      "history/photo-042.webp"
     ],
     "captions": [
       "통행과 복장 단속이 이뤄지던 시대의 서울 광화문 일대, 1971년."
@@ -2288,7 +2288,7 @@ window.DETAILS={
   },
   "팬데믹": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/3/3f/Coronavirus_Check_by_Drive-Through.jpg"
+      "history/photo-052.webp"
     ],
     "captions": [
       "국내 코로나19 대응 현장의 드라이브스루 검사."
@@ -2306,7 +2306,7 @@ window.DETAILS={
   },
   "학도병": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/4/4a/Imperial_Army_Special_volunteer_2.jpg"
+      "history/photo-018.webp"
     ],
     "captions": [
       "일제의 육군특별지원병 제도 관련 기록사진."
@@ -2324,7 +2324,7 @@ window.DETAILS={
   },
   "학력고사": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/d/d0/KSStudyRoomend.jpg"
+      "history/photo-004.webp"
     ],
     "captions": [
       "칸막이 열람석을 갖춘 대학 도서관. 입시·교육 항목의 참고 사진."
@@ -2342,7 +2342,7 @@ window.DETAILS={
   },
   "학생운동": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/4/4d/%EA%B3%A0_%EC%9D%B4%ED%95%9C%EC%97%B4_%EC%B6%94%EB%AA%A8_%EA%B5%B0%EC%A4%91.jpg"
+      "history/photo-047.webp"
     ],
     "captions": [
       "1987년 6월항쟁 뒤 이한열을 추모하기 위해 모인 시민들."
@@ -2360,7 +2360,7 @@ window.DETAILS={
   },
   "학생혁명": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/8/8a/4.19_%ED%98%81%EB%AA%85.jpg"
+      "history/photo-081.webp"
     ],
     "captions": [
       "1960년 4·19혁명 당시 시위 현장."
@@ -2378,8 +2378,8 @@ window.DETAILS={
   },
   "한국전쟁": {
     "images": [
-      "https://devin.aks.ac.kr/image/251cab3b-de6d-4f76-aa62-d90598be3ed3?preset=orig",
-      "https://upload.wikimedia.org/wikipedia/commons/c/c0/Korean_refugees_walk_towards_Taegu.jpg"
+      "history/photo-082.webp",
+      "history/photo-083.webp"
     ],
     "captions": [
       "1950년 9월 인천상륙작전 당시의 국군.",
@@ -2401,7 +2401,7 @@ window.DETAILS={
   },
   "한미상호방위조약": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/8/82/The_Sigining_ceremony_of_the_ROK-U.S._Mutual_Defense_Agreement.png"
+      "history/photo-084.webp"
     ],
     "captions": [
       "대한민국과 미국의 상호방위조약 서명식."
@@ -2419,7 +2419,7 @@ window.DETAILS={
   },
   "한일국교정상화": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/f/f5/A_copy_of_Treaty_on_Basic_Relations_between_Japan_and_the_Republic_of_Korea.jpg"
+      "history/photo-085.webp"
     ],
     "captions": [
       "한일 양국의 국교 정상화를 명시한 한일기본조약 사본."
@@ -2437,8 +2437,8 @@ window.DETAILS={
   },
   "한일협정": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/f/f5/A_copy_of_Treaty_on_Basic_Relations_between_Japan_and_the_Republic_of_Korea.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/c/cb/Chunichi1965-06-23-1.jpg"
+      "history/photo-085.webp",
+      "history/photo-086.webp"
     ],
     "captions": [
       "한일 양국의 국교 정상화를 명시한 한일기본조약 사본.",
@@ -2460,8 +2460,8 @@ window.DETAILS={
   },
   "해방": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/0/04/Seoul_Station_in_1945.8.15.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/b/b1/Seoul_on_Independence_Day_in_1945.jpg"
+      "history/photo-008.webp",
+      "history/photo-035.webp"
     ],
     "captions": [
       "광복을 맞은 1945년 8월 15일의 서울역.",
@@ -2483,7 +2483,7 @@ window.DETAILS={
   },
   "혁명공약": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/2/20/5.16_Coup_Park_Chung-hee.jpg"
+      "history/photo-020.webp"
     ],
     "captions": [
       "5·16 군사정변 당시의 박정희."
@@ -2501,7 +2501,7 @@ window.DETAILS={
   },
   "황국신민": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/b/ba/Chosen-Jingu-front-view.jpg"
+      "history/photo-016.webp"
     ],
     "captions": [
       "황민화 정책과 신사 참배의 거점이었던 서울 남산 조선신궁."
@@ -2519,7 +2519,7 @@ window.DETAILS={
   },
   "황국신민서사": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/b/ba/Chosen-Jingu-front-view.jpg"
+      "history/photo-016.webp"
     ],
     "captions": [
       "황민화 정책과 신사 참배의 거점이었던 서울 남산 조선신궁."
@@ -2537,7 +2537,7 @@ window.DETAILS={
   },
   "황민화": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/b/ba/Chosen-Jingu-front-view.jpg"
+      "history/photo-016.webp"
     ],
     "captions": [
       "황민화 정책과 신사 참배의 거점이었던 서울 남산 조선신궁."
@@ -2555,8 +2555,8 @@ window.DETAILS={
   },
   "휴전": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/b/b5/Korean_War_armistice_agreement_1953.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/2/2f/Korean_War_Armistice_Signing,_27_July_1953_(19864802878).jpg"
+      "history/photo-087.webp",
+      "history/photo-088.webp"
     ],
     "captions": [
       "1953년 한국전쟁 정전협정 문서.",
@@ -2578,8 +2578,8 @@ window.DETAILS={
   },
   "휴전선": {
     "images": [
-      "https://devin.aks.ac.kr/image/b58c6ab4-054f-473a-854c-e079111022c7?preset=orig",
-      "https://upload.wikimedia.org/wikipedia/commons/e/ea/070401_Panmunjeom3.jpg"
+      "history/photo-055.webp",
+      "history/photo-056.webp"
     ],
     "captions": [
       "휴전선 남쪽 비무장지대의 경계를 지키는 국군.",
@@ -2601,7 +2601,7 @@ window.DETAILS={
   },
   "흥남철수": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/d/d1/Korean_refugees_aboard_SS_Meredith_Victory_in_December_1950_(NH_95597).jpg"
+      "history/photo-067.webp"
     ],
     "captions": [
       "1950년 12월 흥남 철수 때 메러디스 빅토리호에 오른 피란민들."
@@ -2619,8 +2619,8 @@ window.DETAILS={
   },
   "DMZ": {
     "images": [
-      "https://devin.aks.ac.kr/image/b58c6ab4-054f-473a-854c-e079111022c7?preset=orig",
-      "https://upload.wikimedia.org/wikipedia/commons/e/ea/070401_Panmunjeom3.jpg"
+      "history/photo-055.webp",
+      "history/photo-056.webp"
     ],
     "captions": [
       "휴전선 남쪽 비무장지대의 경계를 지키는 국군.",
@@ -2642,7 +2642,7 @@ window.DETAILS={
   },
   "IMF": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/5/5e/International_Monetary_Fund_(IMF)_(53844898894).jpg"
+      "history/photo-024.webp"
     ],
     "captions": [
       "한국의 1997년 외환위기와 관련된 국제통화기금의 워싱턴 본부."
@@ -2660,7 +2660,7 @@ window.DETAILS={
   },
   "K방역": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/3/3f/Coronavirus_Check_by_Drive-Through.jpg"
+      "history/photo-052.webp"
     ],
     "captions": [
       "국내 코로나19 대응 현장의 드라이브스루 검사."
@@ -2678,7 +2678,7 @@ window.DETAILS={
   },
   "10월유신": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/b/b1/Park_Chung_Hee_(%EB%B0%95%EC%A0%95%ED%9D%AC)_Presidential_Portrait.jpg"
+      "history/photo-026.webp"
     ],
     "captions": [
       "3선 개헌과 유신체제 시기 대통령 박정희."
@@ -2696,7 +2696,7 @@ window.DETAILS={
   },
   "1·4후퇴": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/c/c0/Korean_refugees_walk_towards_Taegu.jpg"
+      "history/photo-083.webp"
     ],
     "captions": [
       "한국전쟁 중 대구로 향하는 피란민. 전쟁기 피란 생활을 보여주는 기록."
@@ -2714,7 +2714,7 @@ window.DETAILS={
   },
   "3·15부정선거": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/8/82/3.15%EA%B5%AD%EB%A6%BD%EB%AC%98%EC%A7%80.JPG"
+      "history/photo-089.webp"
     ],
     "captions": [
       "3·15의거 희생자들을 기리는 국립3·15민주묘지."
@@ -2732,7 +2732,7 @@ window.DETAILS={
   },
   "38선": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/e/ea/070401_Panmunjeom3.jpg"
+      "history/photo-056.webp"
     ],
     "captions": [
       "한반도 비무장지대 안에 있는 판문점."
@@ -2750,7 +2750,7 @@ window.DETAILS={
   },
   "3선개헌": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/b/b1/Park_Chung_Hee_(%EB%B0%95%EC%A0%95%ED%9D%AC)_Presidential_Portrait.jpg"
+      "history/photo-026.webp"
     ],
     "captions": [
       "3선 개헌과 유신체제 시기 대통령 박정희."
@@ -2768,7 +2768,7 @@ window.DETAILS={
   },
   "4·19": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/8/8a/4.19_%ED%98%81%EB%AA%85.jpg"
+      "history/photo-081.webp"
     ],
     "captions": [
       "1960년 4·19혁명 당시 시위 현장."
@@ -2786,7 +2786,7 @@ window.DETAILS={
   },
   "5·10총선거": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/0/0e/Korean_man_voting_in_Nae_Chon_1948_cph.3b13550.jpg"
+      "history/photo-090.webp"
     ],
     "captions": [
       "1948년 제헌 국회의원 선거에서 투표하는 유권자."
@@ -2804,8 +2804,8 @@ window.DETAILS={
   },
   "5·16": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/2/20/5.16_Coup_Park_Chung-hee.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/3/34/Pak_Ch%C5%8Fng-h%C5%ADi,_18_May_1961.jpg"
+      "history/photo-020.webp",
+      "history/photo-091.webp"
     ],
     "captions": [
       "5·16 군사정변 당시의 박정희.",
@@ -2827,7 +2827,7 @@ window.DETAILS={
   },
   "5·18": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/9/9a/Korea-Gwangju-The_former_South_Jeolla_provincial_office_building-01A.jpg"
+      "history/photo-011.webp"
     ],
     "captions": [
       "5·18민주화운동의 현장인 광주 옛 전남도청 일대."
@@ -2845,8 +2845,8 @@ window.DETAILS={
   },
   "6·25": {
     "images": [
-      "https://devin.aks.ac.kr/image/251cab3b-de6d-4f76-aa62-d90598be3ed3?preset=orig",
-      "https://upload.wikimedia.org/wikipedia/commons/c/c0/Korean_refugees_walk_towards_Taegu.jpg"
+      "history/photo-082.webp",
+      "history/photo-083.webp"
     ],
     "captions": [
       "1950년 9월 인천상륙작전 당시의 국군.",
@@ -2868,8 +2868,8 @@ window.DETAILS={
   },
   "6·29선언": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/4/4d/%EA%B3%A0_%EC%9D%B4%ED%95%9C%EC%97%B4_%EC%B6%94%EB%AA%A8_%EA%B5%B0%EC%A4%91.jpg",
-      "https://upload.wikimedia.org/wikipedia/commons/2/20/%EB%8C%80%ED%86%B5%EB%A0%B9%EC%A7%81%EC%84%A0%EC%A0%9C_%EA%B0%9C%ED%97%8C_%EC%B0%AC%EB%B0%98_%EA%B5%AD%EB%AF%BC%ED%88%AC%ED%91%9C.jpg"
+      "history/photo-047.webp",
+      "history/photo-075.webp"
     ],
     "captions": [
       "1987년 6월항쟁 뒤 이한열을 추모하기 위해 모인 시민들.",
@@ -2891,7 +2891,7 @@ window.DETAILS={
   },
   "6월항쟁": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/4/4d/%EA%B3%A0_%EC%9D%B4%ED%95%9C%EC%97%B4_%EC%B6%94%EB%AA%A8_%EA%B5%B0%EC%A4%91.jpg"
+      "history/photo-047.webp"
     ],
     "captions": [
       "1987년 6월항쟁 뒤 이한열을 추모하기 위해 모인 시민들."
@@ -2909,7 +2909,7 @@ window.DETAILS={
   },
   "86아시안게임": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/a/a5/Seoul_Olympic_Stadium_in_1994.jpg"
+      "history/photo-092.webp"
     ],
     "captions": [
       "1986년 서울아시안게임 주 경기장이었던 잠실 주경기장, 1994년 촬영."
@@ -2927,7 +2927,7 @@ window.DETAILS={
   },
   "88올림픽": {
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/c/ca/Fireworks_at_the_closing_ceremonies_of_the_1988_Summer_Games.JPEG"
+      "history/photo-093.webp"
     ],
     "captions": [
       "1988년 서울올림픽 폐회식의 불꽃."
