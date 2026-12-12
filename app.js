@@ -41,19 +41,35 @@ const wordBreaks = new Map([
   ['3·15부정선거', '3·15'], ['야간통행금지 해제', '야간통행금지 ']
 ]);
 
+function appendEraPart(cell, text) {
+  const parts = text.split(/( (?:초|중반|후반|말))(?=-|$)/);
+  parts.forEach((part, index) => {
+    if (index % 2 === 0) {
+      cell.append(part);
+    } else {
+      const qualifier = document.createElement('span');
+      qualifier.className = 'era-qualifier';
+      qualifier.textContent = part;
+      cell.append(qualifier);
+    }
+  });
+}
+
 function setCellText(cell, value, column) {
   let prefix = '';
   if (column === 0) prefix = wordBreaks.get(value) || '';
   if (column === 1) prefix = value.slice(0, value.indexOf('-') + 1);
   if (column === 2 && value === '유행어/기술/인터넷') prefix = '유행어/';
   if (!prefix) {
-    cell.textContent = value;
+    if (column === 1) appendEraPart(cell, value);
+    else cell.textContent = value;
     return;
   }
   for (const text of [prefix, value.slice(prefix.length)]) {
     const phrase = document.createElement('span');
     phrase.className = 'phrase';
-    phrase.textContent = text;
+    if (column === 1) appendEraPart(phrase, text);
+    else phrase.textContent = text;
     cell.append(phrase);
   }
 }

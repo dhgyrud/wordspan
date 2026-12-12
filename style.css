@@ -200,6 +200,7 @@ aside section::after{left:0}
   .row > span:not(:first-child) { font-size: clamp(12px, 3.3vw, 16px); }
   .row > span:last-child { text-align: right; }
   .row > span { text-wrap: balance; }
+  .row .era-qualifier { display: none; }
   .row .phrase { display: inline-block; white-space: nowrap; }
   #rows .row[aria-expanded=true] { background: #ff703e; color: white; }
   #rows .row.is-current[aria-expanded=true] { background: #0239ff; }
