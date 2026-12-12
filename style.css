@@ -74,10 +74,7 @@ aside section::after{left:0}
     min-height: 0;
     margin: auto;
     padding: 0 0 calc(32px + env(safe-area-inset-bottom));
-    --number-width: clamp(49px, 12.5vw, 76px);
-    --columns: minmax(0, 9fr) minmax(0, 10.7fr) minmax(0, 8.8fr) var(--number-width);
-    /* Reserve 21px for the three column gaps, then fit the widest strings in both fonts. */
-    --list-size: min(16px, (92vw - var(--number-width) - 21px) / 25.65);
+    --columns: minmax(0, 1.08fr) minmax(0, 1fr) minmax(0, 1fr) clamp(51px, 14vw, 76px);
     --heading: 26px;
   }
   header { height: auto; padding: 16px 0 36px; }
@@ -145,8 +142,7 @@ aside section::after{left:0}
   .row {
     min-height: 46px;
     line-height: 1.4;
-    font-size: var(--list-size);
-    letter-spacing: -0.035em;
+    font-size: clamp(14px, 3.95vw, 18px);
     scroll-margin-top: var(--heading);
   }
   header, aside, .table-head, #empty {
@@ -199,20 +195,12 @@ aside section::after{left:0}
   @media (prefers-reduced-motion: reduce) {
     .back-to-top { transition: none; }
   }
-  .row > span {
-    display: block;
-    min-width: 0;
-    margin-inline: 3px;
-    padding: 9px 0;
-    white-space: nowrap;
-    transform: scaleX(0.9);
-    transform-origin: left center;
-  }
-  .row .word { display: block; }
-  .row > span:last-child {
-    text-align: right;
-    transform-origin: right center;
-  }
+  .row > span { min-width: 0; padding: 9px 5px 9px 3px; overflow-wrap: anywhere; }
+  .row .word { display: block; word-break: keep-all; font-size: calc(1em - 1px); }
+  .row > span:not(:first-child) { font-size: clamp(12px, 3.3vw, 16px); }
+  .row > span:last-child { text-align: right; }
+  .row > span { text-wrap: balance; }
+  .row .phrase { display: inline-block; white-space: nowrap; }
   #rows .row[aria-expanded=true] { background: #ff703e; color: white; }
   #rows .row.is-current[aria-expanded=true] { background: #0239ff; }
   #rows .row[aria-expanded=false]:hover { background: white; color: black; font-family: SM3SJGothic,sans-serif; }
