@@ -75,9 +75,9 @@ aside section::after{left:0}
     margin: auto;
     padding: 0 clamp(12px, 4vw, 30px) calc(32px + env(safe-area-inset-bottom));
     --columns: minmax(0, 1.08fr) minmax(0, 1fr) minmax(0, 1fr) clamp(51px, 14vw, 76px);
-    --heading: 32px;
+    --heading: 26px;
   }
-  header { height: auto; padding: 16px 0 14px; }
+  header { height: auto; padding: 16px 0 26px; }
   header img { width: 100%; height: auto; }
   aside, main { position: static; width: 100%; padding: 0; margin: 0; }
   aside section { display: none; }
@@ -126,7 +126,12 @@ aside section::after{left:0}
   }
   .mobile-filters label:focus-within span { color: #0239ff; }
   .table-head, .row { grid-template-columns: var(--columns); }
-  .table-head { position: sticky; top: 0; z-index: 2; }
+  .table-head {
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    box-shadow: -40vw 0 #000, 40vw 0 #000;
+  }
   .table-head, .table-head button, .number-heading { height: var(--heading); }
   .table-head button {
     font-size: clamp(12px, 3.45vw, 16px);
