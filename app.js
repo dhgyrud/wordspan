@@ -57,7 +57,10 @@ function appendEraPart(cell, text) {
 
 function setCellText(cell, value, column) {
   let prefix = '';
-  if (column === 0) prefix = wordBreaks.get(value) || '';
+  if (column === 0) {
+    prefix = (wordBreaks.get(value) || '').replace(/\s+/g, '');
+    value = value.replace(/\s+/g, '');
+  }
   if (column === 1) prefix = value.slice(0, value.indexOf('-') + 1);
   if (column === 2 && value === '유행어/기술/인터넷') prefix = '유행어/';
   if (!prefix) {
