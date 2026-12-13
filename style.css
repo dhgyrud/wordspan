@@ -240,5 +240,5 @@ aside section::after{left:0}
   .inline-captions { margin-top: 14px; font-size: 12px; line-height: 1.55; overflow-wrap: anywhere; }
   .inline-captions p { margin: 0; padding: 4px 0; }
   .inline-captions .caption-marker { display: inline; margin-right: 5px; }
-  .inline-captions a { text-decoration: underline !important; text-underline-offset: 3px; }
+  .inline-captions a, .photo-description a { text-decoration: none; }
 }
